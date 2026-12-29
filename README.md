@@ -41,6 +41,7 @@ Free and discounted technology programs available for qualified nonprofit organi
 - [LinkedIn](https://nonprofit.linkedin.com/) - Professional network for marketing, fundraising, and supporter engagement.
 - [Mailchimp](https://mailchimp.com/help/about-nonprofit-discount/) - Email marketing platform for newsletters and campaigns.
 - [Notion](https://www.notion.so/nonprofits) - All-in-one workspace for donor management, fundraising tracking, and documentation.
+- [Postkey](https://postkey.pro/for/nonprofits) - Social media scheduler (21 networks), official-API Instagram DM automation platform, and remote OAuth 2.1 MCP server for AI assistants.
 - [Salesforce](https://www.salesforce.org/nonprofit/) - Cloud-based CRM platform for donor management and fundraising.
 
 ## Productivity & Analytics
