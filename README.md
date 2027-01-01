@@ -63,6 +63,7 @@ Free and discounted technology programs available for qualified nonprofit organi
 ## Business & Operations
 
 - [DocuSign](https://ecom.docusign.com/nonprofit/plans/esignature) - Digital signature platform for electronic signatures and contract management.
+- [MyLastWill](https://mylastwill.org/for-nonprofits/) - Planned-giving and online U.S. will-making platform operated by a 501(c)(3) nonprofit for charitable bequests and IRA beneficiary designations.
 - [PayPal](https://www.paypal.com/charities) - Digital payment platform for accepting donations and processing payments.
 - [Stripe](https://stripe.com/en-es/industries/nonprofits) - Online payment infrastructure for accepting donations and managing subscriptions.
 - [TechSoup](https://www.techsoup.org/) - Technology marketplace providing donated and discounted products from major partners.
